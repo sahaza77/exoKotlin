@@ -17,7 +17,14 @@ import _10_Demos_et_tests.testerEnLot
  */
 fun firstMax(list: List<Int>): List<Int> {
     var iMax = 0
-    // A COMPLETER ICI
+    var max = list[0]
+
+    for (i in 1 until list.size) {
+        if (list[i] > max) {
+            max = list[i]
+            iMax = i
+        }
+    }
     return  listOf(list[iMax], iMax)
 }
 
@@ -38,6 +45,3 @@ fun main() {
     testerEnLot(listDataTests_01a)
     demoEnLot(listDataTests_01a)
 }
-
-
-
